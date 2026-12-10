@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>FSG-BigBand Editor</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="stylesheet" href="editor.css">
+</head>
+<body>
+
+<div id="login" class="login" hidden>
+  <form id="login-form" class="login-box" autocomplete="on">
+    <h1>FSG-BigBand Editor</h1>
+    <p>Melde dich an, um Termine, Fotos und Aufnahmen zu ändern.</p>
+    <label for="login-user">Name</label>
+    <input id="login-user" name="username" autocomplete="username" required>
+    <label for="login-pw">Passwort</label>
+    <input id="login-pw" name="password" type="password" autocomplete="current-password" required>
+    <p id="login-error" class="error" role="alert" hidden></p>
+    <button class="btn primary" type="submit">Anmelden</button>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <header class="top">
+    <button id="btn-tutorial" class="btn small" type="button" title="Erklärt Schritt für Schritt, wie der Editor funktioniert">Tutorial</button>
+    <strong class="brand">FSG-BigBand Editor</strong>
+    <span id="who" class="who"></span>
+    <span id="dirty" class="badge" hidden>Nicht veröffentlicht</span>
+    <span class="spacer"></span>
+    <button id="btn-discard" class="btn" type="button">Änderungen verwerfen</button>
+    <button id="btn-publish" class="btn primary" type="button">Veröffentlichen</button>
+    <button id="btn-logout" class="btn" type="button">Abmelden</button>
+  </header>
+  <div id="status" class="status" role="status" aria-live="polite" hidden></div>
+
+  <div class="layout">
+    <main class="work">
+      <div class="tabs" role="tablist" aria-label="Bereiche">
+        <button class="tab" role="tab" data-tab="events" aria-selected="true" type="button">Termine</button>
+        <button class="tab" role="tab" data-tab="photos" aria-selected="false" type="button">Fotos</button>
+        <button class="tab" role="tab" data-tab="recordings" aria-selected="false" type="button">Aufnahmen</button>
+        <button class="tab" role="tab" data-tab="pieces" aria-selected="false" type="button">Repertoire</button>
+        <button class="tab" role="tab" data-tab="timeline" aria-selected="false" type="button">Meilensteine</button>
+        <button class="tab" role="tab" data-tab="votes" aria-selected="false" type="button">Bewertungen</button>
+        <button class="tab" role="tab" data-tab="surveys" aria-selected="false" type="button">Umfragen</button>
+        <button class="tab" role="tab" data-tab="proposals" aria-selected="false" type="button">Vorschläge</button>
+        <button class="tab" role="tab" data-tab="notice" aria-selected="false" type="button">Hinweis</button>
+        <button class="tab" role="tab" data-tab="advanced" aria-selected="false" type="button">Erweitert</button>
+      </div>
+
+      <section id="tab-events" class="panel" role="tabpanel">
+        <h2>Termine</h2>
+        <form id="event-form" class="form" autocomplete="off">
+          <h3 id="event-form-title">Neuer Termin</h3>
+          <div class="row">
+            <div><label for="ev-date">Datum</label><input id="ev-date" type="date" required></div>
+            <div><label for="ev-time">Beginn</label><input id="ev-time" type="time"></div>
+            <div><label for="ev-end">Ende</label><input id="ev-end" type="time"></div>
+          </div>
+          <label for="ev-title">Titel</label>
+          <input id="ev-title" maxlength="120" required placeholder="z. B. Weihnachtskonzert">
+          <div class="row">
+            <div><label for="ev-category">Art</label>
+              <select id="ev-category">
+                <option>Konzert</option><option>Auftritt</option><option>Jubiläum</option>
+                <option>Workshop</option><option>Reise</option><option>Aufnahme</option><option>Sonstiges</option>
+              </select></div>
+            <div class="grow"><label for="ev-place">Ort</label><input id="ev-place" maxlength="120" placeholder="z. B. Stadthalle Marbach"></div>
+          </div>
+          <label for="ev-text">Beschreibung</label>
+          <textarea id="ev-text" rows="3" maxlength="1000" placeholder="Optional"></textarea>
+          <div class="evimg">
+            <b class="lbl">Bild (optional)</b>
+            <img id="ev-img-prev" alt="" hidden>
+            <div class="btns">
+              <label for="ev-image" class="btn small file-btn" id="ev-img-label">Bild auswählen</label>
+              <input id="ev-image" type="file" accept="image/jpeg,image/png,image/webp" class="visually-hidden">
+              <button class="btn small danger" type="button" id="ev-img-remove" hidden>Bild entfernen</button>
+            </div>
+            <p class="hint">Ohne Bild erscheint der Termin als Karte ohne Platzhalter.</p>
+            <label for="ev-img-alt" id="ev-img-alt-label" hidden>Bildbeschreibung (für Screenreader)</label>
+            <input id="ev-img-alt" maxlength="200" hidden>
+          </div>
+          <div class="actions">
+            <button class="btn primary" type="submit" id="ev-save">Termin übernehmen</button>
+            <button class="btn" type="button" id="ev-cancel" hidden>Abbrechen</button>
+          </div>
+        </form>
+        <h3>Alle Termine</h3>
+        <ul id="event-list" class="list"></ul>
+      </section>
+
+      <section id="tab-photos" class="panel" role="tabpanel" hidden>
+        <h2>Fotos</h2>
+        <p class="hint">Fotos werden vor dem Hochladen automatisch verkleinert. Bitte nur Fotos verwenden, für die eine Einwilligung vorliegt.</p>
+        <p class="hint repo-size" hidden></p>
+        <label for="photo-input" class="btn primary file-btn">Fotos auswählen</label>
+        <input id="photo-input" type="file" accept="image/jpeg,image/png,image/webp" multiple class="visually-hidden">
+        <ul id="photo-list" class="photos"></ul>
+      </section>
+
+      <section id="tab-recordings" class="panel" role="tabpanel" hidden>
+        <h2>Aufnahmen</h2>
+        <p class="hint repo-size" hidden></p>
+        <div id="group-list"></div>
+        <form id="group-form" class="form" autocomplete="off">
+          <h3>Neue Gruppe</h3>
+          <label for="gr-title">Titel der Gruppe</label>
+          <input id="gr-title" maxlength="100" required placeholder="z. B. Weihnachtskonzert 2026">
+          <label for="gr-text">Beschreibung</label>
+          <textarea id="gr-text" rows="2" maxlength="600" placeholder="Optional"></textarea>
+          <button class="btn primary" type="submit">Gruppe anlegen</button>
+        </form>
+      </section>
+
+      <section id="tab-pieces" class="panel" role="tabpanel" hidden>
+        <h2>Repertoire</h2>
+        <p class="hint">Stücke, die die Band spielt. Zu jedem Stück kann es ein YouTube-Video vom Arrangement und/oder von der Aufnahme der BigBand geben. Ist ein Video nicht vollständig, wird „(unvollständig)“ daneben angezeigt.</p>
+        <form id="piece-form" class="form" autocomplete="off">
+          <h3 id="piece-form-title">Neues Stück</h3>
+          <label for="pc-title">Titel</label>
+          <input id="pc-title" maxlength="120" required placeholder="z. B. Fly Me to the Moon">
+          <label for="pc-arr">Arrangeur (optional)</label>
+          <input id="pc-arr" maxlength="120">
+          <div class="row">
+            <div class="grow"><label for="pc-arr-yt">YouTube-Link des Arrangements (optional)</label><input id="pc-arr-yt" placeholder="https://www.youtube.com/watch?v=…"></div>
+            <div class="chk"><label><input type="checkbox" id="pc-arr-inc"> unvollständig</label></div>
+          </div>
+          <p class="hint"><button class="btn small" type="button" id="pc-arr-ytup">Video erstellen und bei YouTube hochladen …</button> <button class="btn small" type="button" id="pc-arr-ytvis">Sichtbarkeit bei YouTube …</button></p>
+          <label for="pc-arr-mp3">MP3-Datei des Arrangements (optional, höchstens 15 MB)</label>
+          <input id="pc-arr-mp3" type="file" accept="audio/mpeg,.mp3">
+          <p id="pc-arr-cur" class="hint" hidden></p>
+          <label class="check" id="pc-arr-rm-l" hidden><input type="checkbox" id="pc-arr-rm"> MP3 entfernen</label>
+          <div class="row">
+            <div class="grow"><label for="pc-rec-yt">YouTube-Link der BigBand-Aufnahme (optional)</label><input id="pc-rec-yt" placeholder="https://www.youtube.com/watch?v=…"></div>
+            <div class="chk"><label><input type="checkbox" id="pc-rec-inc"> unvollständig</label></div>
+          </div>
+          <p class="hint"><button class="btn small" type="button" id="pc-rec-ytup">Video erstellen und bei YouTube hochladen …</button> <button class="btn small" type="button" id="pc-rec-ytvis">Sichtbarkeit bei YouTube …</button></p>
+          <label for="pc-rec-mp3">MP3-Datei der BigBand-Aufnahme (optional, höchstens 15 MB)</label>
+          <input id="pc-rec-mp3" type="file" accept="audio/mpeg,.mp3">
+          <p id="pc-rec-cur" class="hint" hidden></p>
+          <label class="check" id="pc-rec-rm-l" hidden><input type="checkbox" id="pc-rec-rm"> MP3 entfernen</label>
+          <div class="actions">
+            <button class="btn primary" type="submit" id="pc-save">Stück übernehmen</button>
+            <button class="btn" type="button" id="pc-cancel" hidden>Abbrechen</button>
+          </div>
+        </form>
+        <form id="bulk-form" class="form" autocomplete="off">
+          <h3>Mehrere Stücke auf einmal</h3>
+          <label for="bulk-text">Ein Stück pro Zeile: Titel, Arrangeur, YouTube-Link des Arrangements, YouTube-Link der BigBand-Aufnahme</label>
+          <textarea id="bulk-text" rows="6" placeholder="Fly Me to the Moon, Quincy Jones, https://youtu.be/…, https://youtu.be/…&#10;Route 66, Nelson Riddle, https://youtu.be/…&#10;Moanin, Benny Golson"></textarea>
+          <p class="hint">Titel und Arrangeur sind Pflicht, die Links sind freiwillig. Mit nur einem Link ist es der des Arrangements. Ohne Link gibt es kein Video. Ein Titel mit Komma kommt in Anführungszeichen, z. B. "Hello, Dolly". Aus Excel kopierte Zeilen (mit Tabulator) gehen auch. Titel, die es schon gibt, werden nicht geändert.</p>
+          <div class="actions">
+            <button class="btn primary" type="submit">Stücke hinzufügen</button>
+            <button class="btn" type="button" id="pc-seed" hidden>Titel aus den Aufnahmen übernehmen</button>
+          </div>
+        </form>
+        <h3>Alle Stücke <span id="pc-count" class="hint"></span></h3>
+        <ul id="piece-list" class="list"></ul>
+      </section>
+
+      <section id="tab-timeline" class="panel" role="tabpanel" hidden>
+        <h2>Meilensteine</h2>
+        <p class="hint">Auf der Seite „Über uns“ stehen immer „Gründung“ oben und „Jetzt“ unten. Alle weiteren Meilensteine erscheinen erst, wenn Besucher auf „Weitere Meilensteine“ klicken.</p>
+        <div class="form" id="tl-fixed">
+          <h3>Gründung</h3>
+          <div class="row">
+            <div><label for="tl-s-year">Jahr</label><input id="tl-s-year" maxlength="20"></div>
+            <div class="grow"><label for="tl-s-title">Titel</label><input id="tl-s-title" maxlength="120"></div>
+          </div>
+          <label for="tl-s-text">Text</label>
+          <textarea id="tl-s-text" rows="2" maxlength="600"></textarea>
+          <h3>Jetzt</h3>
+          <div class="row">
+            <div><label for="tl-n-year">Beschriftung</label><input id="tl-n-year" maxlength="20" placeholder="Jetzt"></div>
+            <div class="grow"><label for="tl-n-title">Titel</label><input id="tl-n-title" maxlength="120"></div>
+          </div>
+          <label for="tl-n-text">Text</label>
+          <textarea id="tl-n-text" rows="2" maxlength="600"></textarea>
+        </div>
+        <form id="tl-form" class="form" autocomplete="off">
+          <h3 id="tl-form-title">Weiterer Meilenstein</h3>
+          <div class="row">
+            <div><label for="tl-year">Jahr</label><input id="tl-year" maxlength="20" required placeholder="2030"></div>
+            <div class="grow"><label for="tl-title">Titel</label><input id="tl-title" maxlength="120" required></div>
+          </div>
+          <label for="tl-text">Text</label>
+          <textarea id="tl-text" rows="2" maxlength="600" placeholder="Optional"></textarea>
+          <div class="actions">
+            <button class="btn primary" type="submit" id="tl-save">Meilenstein übernehmen</button>
+            <button class="btn" type="button" id="tl-cancel" hidden>Abbrechen</button>
+          </div>
+        </form>
+        <h3>Weitere Meilensteine <span id="tl-count" class="hint"></span></h3>
+        <p class="hint">Sortiert nach Jahr. Im selben Jahr änderst du die Reihenfolge mit den Pfeilen: oben steht, was früher war. Fotos ordnest du im Tab „Fotos“ einem Meilenstein zu.</p>
+        <ul id="tl-list" class="list"></ul>
+      </section>
+
+      <section id="tab-proposals" class="panel" role="tabpanel" hidden>
+        <h2>Stückvorschläge</h2>
+        <p class="hint">Hier erscheinen Stücke, die Musiker auf der Bewertungsseite vorschlagen. Zu jedem Vorschlag siehst du Nutzername und Stimme, damit du die Person ansprechen kannst.</p>
+        <p id="pr-msg" class="hint" hidden></p>
+        <div id="pr-body" hidden>
+          <label class="check"><input type="checkbox" id="pr-open"> Musiker dürfen Stücke vorschlagen (Knopf „Stück vorschlagen“ auf der Bewertungsseite)</label>
+          <div class="btns"><button class="btn small" type="button" id="pr-reload">Aktualisieren</button></div>
+          <p id="pr-count" class="hint"></p>
+          <ul id="pr-list" class="list"></ul>
+        </div>
+      </section>
+      <section id="tab-surveys" class="panel" role="tabpanel" hidden>
+        <h2>Umfragen</h2>
+        <p class="hint">Eigene Umfragen für die Musiker, zum Beispiel über das Konzertprogramm oder einen Termin. Die Musiker beantworten sie auf der Bewertungsseite. Die Stückbewertung dort bleibt immer bestehen.</p>
+        <p id="sv-msg" class="hint" hidden></p>
+        <div id="sv-body" hidden>
+          <div id="sv-listview">
+            <div class="actions"><button class="btn primary" type="button" id="sv-new">Neue Umfrage</button><button class="btn small" type="button" id="sv-reload">Aktualisieren</button></div>
+            <ul id="sv-list" class="list"></ul>
+          </div>
+          <form id="sv-form" class="form" hidden>
+            <h3 id="sv-form-title">Neue Umfrage</h3>
+            <label for="sv-title">Titel</label>
+            <input id="sv-title" maxlength="100">
+            <label for="sv-desc">Beschreibung (optional)</label>
+            <textarea id="sv-desc" rows="2" maxlength="500"></textarea>
+            <label class="check"><input type="checkbox" id="sv-anon"> Anonym: niemand sieht, wer was geantwortet hat</label>
+            <p class="hint" id="sv-anon-hint">Anonyme Umfragen kann man nur einmal abschicken. Du siehst nur Summen. Die Aufteilung nach Instrumentengruppe gibt es erst, wenn jede beteiligte Gruppe mindestens drei Antworten hat. Neue Antworten erscheinen erst nach etwa 15 Minuten in den gespeicherten Daten. Die Auswahl lässt sich später nicht mehr ändern.</p>
+            <p class="hint" id="sv-locked" hidden>Es gibt schon Antworten. Die Fragen lassen sich deshalb nicht mehr ändern. Titel und Beschreibung schon. Für andere Fragen erstellst du eine Kopie.</p>
+            <h3>Fragen</h3>
+            <div id="sv-questions"></div>
+            <div class="actions" id="sv-addq">
+              <button class="btn small" type="button" data-add="single">+ Einzelauswahl</button>
+              <button class="btn small" type="button" data-add="multi">+ Mehrfachauswahl</button>
+              <button class="btn small" type="button" data-add="rating">+ Bewertung 1 bis 10</button>
+            </div>
+            <p id="sv-err" class="error" role="alert" hidden></p>
+            <div class="actions"><button class="btn primary" type="submit">Umfrage speichern</button><button class="btn" type="button" id="sv-cancel">Abbrechen</button></div>
+          </form>
+          <div id="sv-results" hidden></div>
+        </div>
+      </section>
+      <section id="tab-votes" class="panel" role="tabpanel" hidden>
+        <h2>Bewertungen der Musiker</h2>
+        <p class="hint">Hier siehst du, welche Stücke die Musiker gern spielen (1 bis 10) und wie die einzelnen Instrumentengruppen abgestimmt haben. Die Musiker bewerten auf der eigenen Bewertungsseite.</p>
+        <p id="vt-msg" class="hint" hidden></p>
+        <div id="vt-body" hidden>
+          <div class="actions">
+            <button class="btn small" type="button" id="vt-reload">Aktualisieren</button>
+            <a id="vt-link" class="btn small" target="_blank" rel="noopener" hidden>Bewertungsseite öffnen</a>
+          </div>
+          <h3>Link auf der Website</h3>
+          <label class="check"><input type="checkbox" id="vt-linkpub"> Auf der Seite „Repertoire“ einen Knopf „Stücke bewerten“ zur Bewertungsseite anzeigen</label>
+          <p class="hint">Die Änderung wird wie alles andere mit „Veröffentlichen“ sichtbar.</p>
+          <h3>Bandcode</h3>
+          <p class="hint">Mit diesem 4-stelligen Code legen sich neue Musiker ein Konto an. Bereits angelegte Konten bleiben, wenn du den Code änderst.</p>
+          <div class="row">
+            <div><label for="vt-code">Code (4 Ziffern)</label><input id="vt-code" inputmode="numeric" maxlength="4" pattern="[0-9]{4}"></div>
+          </div>
+          <div class="actions">
+            <button class="btn small primary" type="button" id="vt-code-save">Code speichern</button>
+            <button class="btn small" type="button" id="vt-code-rand">Zufälligen Code vorschlagen</button>
+          </div>
+          <h3>Auswertung</h3>
+          <label class="check"><input type="checkbox" id="vt-expired"> Auch ehemalige Mitglieder mitzählen (Abi-Jahr abgelaufen: ab 1. August)</label>
+          <label for="vt-stat">Wert</label>
+          <select id="vt-stat">
+            <option value="avg">Durchschnitt</option>
+            <option value="median">Median</option>
+          </select>
+          <label for="vt-sort">Sortierung</label>
+          <select id="vt-sort">
+            <option value="best">Beliebteste zuerst</option>
+            <option value="worst">Unbeliebteste zuerst</option>
+            <option value="count">Meiste Bewertungen zuerst</option>
+            <option value="title">Nach Titel</option>
+          </select>
+          <h3>Stücke</h3>
+          <p class="hint">Durchschnitt von 1 bis 10. Mit „Stimmen“ siehst du jede Stimme einzeln.</p>
+          <div class="vt-scroll"><table id="vt-table" class="vt"></table></div>
+          <h3>Mitglieder</h3>
+          <p id="vt-members-info" class="hint"></p>
+          <div id="vt-reset-out" class="form" hidden></div>
+          <ul id="vt-members" class="list"></ul>
+        </div>
+      </section>
+      <section id="tab-notice" class="panel" role="tabpanel" hidden>
+        <h2>Hinweis</h2>
+        <p class="hint">Der Hinweis steht als farbiger Streifen oben auf jeder Seite, zum Beispiel „Die Probe am 20. November fällt aus.“ Leer lassen, um ihn auszublenden.</p>
+        <label for="no-text">Text</label>
+        <textarea id="no-text" rows="2" maxlength="300"></textarea>
+        <div class="row">
+          <div class="grow"><label for="no-link-text">Link-Text (optional)</label><input id="no-link-text" maxlength="60" placeholder="z. B. Mehr erfahren"></div>
+          <div class="grow"><label for="no-link-url">Link-Adresse (optional)</label><input id="no-link-url" maxlength="300" placeholder="https://… oder veranstaltungen.html"></div>
+        </div>
+      </section>
+
+      <section id="tab-advanced" class="panel" role="tabpanel" hidden>
+        <h2>Erweitert: Seiten selbst bearbeiten</h2>
+        <p class="hint">Wähle rechts eine Seite und klicke in der Vorschau auf einen Text, einen Knopf oder ein Bild. Hier änderst du dann Text, Link, Größe und Aussehen. Mit „Ausblenden“ verschwindet ein Element von der Seite.</p>
+        <label for="adv-el">Element dieser Seite</label>
+        <select id="adv-el"></select>
+        <form id="adv-form" class="form adv" autocomplete="off" hidden>
+          <h3 id="adv-title">Element</h3>
+          <div id="adv-text-row">
+            <label for="adv-text">Text</label>
+            <textarea id="adv-text" rows="3" maxlength="2000"></textarea>
+          </div>
+          <div id="adv-fmt-row">
+            <b class="lbl">Schrift</b>
+            <div class="fmt">
+              <label class="check"><input type="checkbox" id="adv-bold"> <b>Fett</b></label>
+              <label class="check"><input type="checkbox" id="adv-italic"> <i>Kursiv</i></label>
+              <label class="check"><input type="checkbox" id="adv-underline"> <u>Unterstrichen</u></label>
+            </div>
+            <div class="row">
+              <div class="grow">
+                <label for="adv-font">Schriftart</label>
+                <select id="adv-font">
+                  <option value="">Wie bisher</option>
+                  <option value="display">Bricolage Grotesque (Überschriften)</option>
+                  <option value="body">Figtree (Fließtext)</option>
+                  <option value="serif">Serif (Georgia)</option>
+                  <option value="mono">Schreibmaschine (Monospace)</option>
+                </select>
+              </div>
+              <div class="grow">
+                <label for="adv-color">Schriftfarbe</label>
+                <select id="adv-color">
+                  <option value="">Wie bisher</option>
+                  <option value="gold">Gold</option>
+                  <option value="brown">Braun</option>
+                  <option value="deep">Dunkelbraun</option>
+                  <option value="burgundy">Burgund</option>
+                  <option value="black">Schwarz</option>
+                  <option value="cream">Creme</option>
+                  <option value="white">Weiß</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div id="adv-link-row">
+            <label for="adv-link">Text als Link (leer lassen = kein Link)</label>
+            <input id="adv-link" maxlength="300" placeholder="https://…  |  tel:+49714484580  |  mailto:name@example.org  |  kontakt.html">
+          </div>
+          <div id="adv-href-row">
+            <label for="adv-href">Link</label>
+            <input id="adv-href" maxlength="300" placeholder="https://…  |  mailto:name@example.org  |  kontakt.html">
+          </div>
+          <div id="adv-tile-row" hidden>
+            <label for="adv-tile">Farbe der Kachel</label>
+            <select id="adv-tile">
+              <option value="k1">Dunkelbraun</option>
+              <option value="k2">Braun</option>
+              <option value="k3">Kupfer</option>
+              <option value="k4">Burgund</option>
+              <option value="k5">Schwarz</option>
+              <option value="k6">Gold</option>
+            </select>
+            <b class="lbl">Hintergrundbild (optional)</b>
+            <img id="adv-bg-prev" class="bgprev" alt="" hidden>
+            <div class="btns">
+              <label for="adv-bg" class="btn small file-btn">Bild auswählen</label>
+              <input id="adv-bg" type="file" accept="image/jpeg,image/png,image/webp" class="visually-hidden">
+              <button class="btn small danger" type="button" id="adv-bg-remove" hidden>Bild entfernen</button>
+            </div>
+          </div>
+          <div id="adv-variant-row">
+            <label for="adv-variant">Aussehen des Knopfes</label>
+            <select id="adv-variant">
+              <option value="gold">Gold, gefüllt</option>
+              <option value="cream">Hell, gefüllt</option>
+              <option value="line">Nur Rahmen</option>
+            </select>
+          </div>
+          <label for="adv-size">Schriftgröße / Größe: <output id="adv-size-out">100 %</output></label>
+          <input id="adv-size" type="range" min="30" max="300" step="5" value="100">
+          <label class="check"><input type="checkbox" id="adv-hidden"> Ausblenden</label>
+          <div class="actions"><button class="btn small" type="button" id="adv-reset">Dieses Element zurücksetzen</button></div>
+        </form>
+        <div id="adv-orphans" hidden>
+          <h3>Nicht mehr gefundene Änderungen</h3>
+          <p class="hint">Diese Änderungen passen zu keinem Element dieser Seite mehr, zum Beispiel nach einem Update der Seite.</p>
+          <ul id="adv-orphan-list" class="list"></ul>
+        </div>
+      </section>
+    </main>
+
+    <aside class="preview" aria-label="Vorschau">
+      <div class="pv-bar">
+        <label for="pv-page">Vorschau</label>
+        <select id="pv-page">
+          <option value="index.html">Start</option>
+          <option value="ueber-uns.html">Über uns</option>
+          <option value="veranstaltungen.html">Konzerte</option>
+          <option value="repertoire.html">Repertoire</option>
+          <option value="hoeren.html">Hören</option>
+          <option value="mitmachen.html">Mitmachen</option>
+          <option value="kontakt.html">Kontakt</option>
+          <option value="impressum.html">Impressum</option>
+          <option value="datenschutz.html">Datenschutz</option>
+        </select>
+      </div>
+      <iframe id="pv" title="Vorschau der Seite"></iframe>
+    </aside>
+  </div>
+</div>
+
+<script src="editor.js"></script>
+<script src="tutorial.js"></script>
+</body>
+</html>
