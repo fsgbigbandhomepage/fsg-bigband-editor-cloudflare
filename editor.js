@@ -1527,7 +1527,8 @@
     $('vt-members-info').textContent = d.members.length + ' Mitglieder, davon ' + active + ' aktiv und ' + (d.members.length - active) + ' mit abgelaufenem Abi-Jahr. Gezählt werden ' + Object.keys(counted).length + '.';
     var ul = $('vt-members'); clear(ul);
     d.members.slice().sort(function (a, b) { return a.group.localeCompare(b.group, 'de') || a.part.localeCompare(b.part, 'de', { numeric: true }) || a.name.localeCompare(b.name, 'de'); }).forEach(function (m) {
-      var n = Object.keys(d.votes[m.id] || {}).length;
+      var mineV = d.votes[m.id] || {};
+      var n = d.pieces.filter(function (p) { return mineV[p.id] != null; }).length;
       var rst = h('button', { type: 'button', class: 'btn small', text: 'Passwort zurücksetzen' });
       armed(rst, 'Passwort zurücksetzen', function () {
         /* Das vorläufige Passwort entsteht hier im Browser und wird umgerechnet (PBKDF2); der Server der Bewertungsseite bekommt nur den Rechenwert.
